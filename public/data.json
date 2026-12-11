@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": 1,
+    "name": "Rolex",
+    "model": "Cosmograph Daytona",
+    "price": "€32,500",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49",
+    "description": "An iconic luxury chronograph crafted for precision, performance and timeless elegance.",
+    "tagline": "A Crown for Every Achievement."
+  },
+  {
+    "id": 2,
+    "name": "Patek Philippe",
+    "model": "Nautilus 5711",
+    "price": "€110,000",
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d",
+    "description": "A sophisticated timepiece featuring an elegant design and exceptional Swiss craftsmanship.",
+    "tagline": "You Never Actually Own a Patek Philippe."
+  },
+  {
+    "id": 3,
+    "name": "Audemars Piguet",
+    "model": "Royal Oak",
+    "price": "€48,000",
+    "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa",
+    "description": "A bold luxury watch combining an iconic octagonal bezel with exceptional finishing.",
+    "tagline": "The Art of Being Different."
+  },
+  {
+    "id": 4,
+    "name": "Omega",
+    "model": "Speedmaster Moonwatch",
+    "price": "€8,500",
+    "image": "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7",
+    "description": "A legendary chronograph celebrated for its precision and connection to space exploration.",
+    "tagline": "Beyond the Limits of Time."
+  },
+  {
+    "id": 5,
+    "name": "Cartier",
+    "model": "Santos de Cartier",
+    "price": "€8,200",
+    "image": "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e",
+    "description": "A timeless expression of Parisian luxury with distinctive design and refined details.",
+    "tagline": "Elegance Never Goes Out of Time."
+  },
+  {
+    "id": 6,
+    "name": "TAG Heuer",
+    "model": "Carrera Chronograph",
+    "price": "€6,500",
+    "image": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3",
+    "description": "A sporty luxury chronograph inspired by motorsport heritage and precision engineering.",
+    "tagline": "Designed to Win."
+  },
+  {
+    "id": 7,
+    "name": "Richard Mille",
+    "model": "RM 11-03",
+    "price": "€250,000",
+    "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1",
+    "description": "An avant-garde timepiece combining futuristic aesthetics and innovative engineering.",
+    "tagline": "A New Dimension of Luxury."
+  },
+  {
+    "id": 8,
+    "name": "Hublot",
+    "model": "Big Bang Unico",
+    "price": "€22,000",
+    "image": "https://images.unsplash.com/photo-1542496658-e33a6d0d50f6",
+    "description": "A contemporary luxury watch featuring bold styling and innovative material combinations.",
+    "tagline": "The Art of Fusion."
+  }
+]

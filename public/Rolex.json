@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Godfather Classic Watch",
+    "brand": "Godfather",
+    "category": "CoreLuxury",
+    "price": "€42,500",
+    "description": "Premium luxury watch",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB7vwnUDNBCB5x4x_T-LbjlL7VXzWYWK3TuAdy4oUMjA&s=10",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Godfather Royal Watch",
+    "brand": "Godfather",
+    "category": "CoreLuxury",
+    "price": "€52,500",
+    "description": "Elegant royal design watch",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoppq3uYSWNGo7d9mM2xrBX4b44KQELsL95UDRFU_ULw&s=10",
+    "inStock": true
+  }
+]

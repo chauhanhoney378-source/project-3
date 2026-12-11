@@ -1,0 +1,18 @@
+[
+  {
+    "id": 3,
+    "name": "Patek Philippe Calatrava",
+    "model": "5227G",
+    "image": "https://images.unsplash.com/photo-1539874754764-5a96559165b0",
+    "tagline": "Elegance in Its Purest Form",
+    "description": "A sophisticated dress watch known for its minimalist design, refined details and timeless Swiss watchmaking."
+  },
+  {
+    "id": 4,
+    "name": "Patek Philippe Grand Complications",
+    "model": "5270P",
+    "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa",
+    "tagline": "Masterpiece of Watchmaking",
+    "description": "An extraordinary timepiece showcasing advanced complications and exceptional mechanical craftsmanship."
+  }
+]
